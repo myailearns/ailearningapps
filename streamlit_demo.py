@@ -16,3 +16,4 @@ question = st.text_input("Enter query")
 if question: 
     res = llm.invoke(question)
     st.write(res.content)
+    print("ueuoue")
